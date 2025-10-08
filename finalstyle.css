@@ -1,0 +1,423 @@
+/*-----------------------------------------------
+ブロックの基底要素
+-----------------------------------------------*/
+
+html {
+	scroll-behavior: smooth;
+	font-size: 62.5%;
+	font-family: 'Noto Sans', serif;
+}
+
+body * {
+	font-family: 'Noto Sans JP', sans-serif;
+	box-sizing: border-box;
+	text-decoration: none;
+	font-size: 1.6rem;
+	margin: 0;
+}
+
+body {
+	margin: 0;
+}
+
+p {
+	margin: 0;
+}
+
+img {
+	width: 100%;
+}
+
+
+.final1_header {
+	display: flex;
+	justify-content: flex-end;
+	gap: 33px;
+	font-weight: 500;
+	font-size: 20px;
+	margin-top: 27px;
+	margin-right: 60px;
+}
+.header_button {
+	color: black;
+}
+.menuButton{
+	display: none;
+	width: 30px;
+	height: 18px;
+	margin-top: 20px;
+	border: none;
+}
+@media (max-width: 868px) {
+	.final1_header{
+		margin-right: none;
+	}
+	.menuButton{
+		display: flex;
+		justify-content: flex-end;
+	}
+	.header_button{
+		display: none;
+	}
+}
+
+.mainmaxwidth {
+	max-width: 75%;
+	width: 100%;
+	margin: 0 auto;
+}
+.jikosyokai {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 140px;
+}
+.namaesyokai {
+	font-weight: 700;
+	font-size: 44px;
+	color: black;
+}
+.komakana {
+	font-weight: 400;
+	font-size: 16px;
+	color: black;
+	margin-top: 40px;
+}
+.jikosyokaibutton {
+	width: 208px;
+	height: 47px;
+	background-color: rgba(255, 100, 100, 1);
+	margin-top: 38px;
+	border-radius: 2px;
+	border: none;
+}
+.jikosyokaipage {
+	font-weight: 500;
+	font-size: 20px;
+	color: rgba(255, 255, 255, 1);
+}
+.johnookisa {
+	width: 243px;
+	height: 243px;
+}
+@media (max-width: 890px){
+	.jikosyokai{
+		display: flex;
+		flex-direction: column-reverse;
+		align-items: center;
+		margin-top: 83px;
+	}
+	.jikosyokai_hidari{
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+	.namaesyokai{
+		text-align: center;
+	}
+	.komakana{
+		text-align: center;
+	}
+	.br-sp{
+		display: none;
+	}
+	.johnookisa{
+		max-width: 50%;
+		height: auto;
+	}
+}
+
+
+.mizuiro {
+	background-color: rgba(237, 247, 250, 1);
+	width: 100%;
+	height: 396px;
+	margin-top: 71px;
+}
+.mizuiroue {
+	display: flex;
+	justify-content: space-between;
+}
+.Recent {
+	font-weight: 400;
+	font-size: 22px;
+	line-height: 60px;
+	vertical-align: bottom;
+	padding-top: 7px;
+}
+.mottomiru {
+	color: rgba(0, 168, 204, 1);
+	font-weight: 400;
+	font-size: 16px;
+	padding-top: 27px;
+}
+.mizuiro_hidari {
+    display: flex;
+    flex-direction: column;
+    row-gap: 17px;
+	background-color: rgba(255, 255, 255, 1);
+	width: 418px;
+	height: 295px;
+	padding-left: 23px;
+}
+.mizuiroleft_h {
+	font-weight: 700;
+	font-size: 26px;
+	padding-top: 24px;
+}
+.leftdate_matome {
+	display: flex;
+	gap: 26px;
+	font-weight: 400;
+	font-size: 18px;
+}
+.mizuiroleft_bo {
+	width: 1px;
+	height: 21px;
+	background-color: rgba(0, 0, 0, 1);
+}
+.mizuiroleft_setumei {
+	font-weight: 400;
+	font-size: 16px;
+}
+.mizuiro_migi {
+    display: flex;
+    flex-direction: column;
+    row-gap: 17px;
+	background-color: rgba(255, 255, 255, 1);
+	width: 418px;
+	height: 295px;
+	padding-left: 23px;
+}
+.mizuiroright_h {
+	font-weight: 700;
+	font-size: 26px;
+	padding-top: 24px;
+}
+.rightdate_matome {
+	display: flex;
+	gap: 26px;
+	font-weight: 400;
+	font-size: 18px;
+}
+.mizuiroright_bo {
+	width: 1px;
+	height: 21px;
+	background-color: rgba(0, 0, 0, 1);
+}
+.mizuiroright_setumei {
+	font-weight: 400;
+	font-size: 16px;
+}
+.mizuiro_midashi {
+	display: flex;
+	margin-top: 2px;
+	gap: 20px;
+}
+.br-spBlock{
+	display: none;
+}
+
+@media (max-width: 890px){
+	.mizuiro{
+		height: 647px;
+	}
+	.mizuiro_midashi{
+		flex-direction: column;
+		gap: 17px;
+		align-items: center;
+	}
+	.mizuiroue{
+		flex-direction: column;
+		align-items: center;
+	}
+	.mottomiru{
+		display: none;
+	}
+	.mizuiro_hidari{
+		width: 354px;
+		height: 266px;
+		padding-left: 19px;
+		padding-right: 21px;
+	}
+	.mizuiroleft_h{
+		padding-top: 12px;
+	}
+	.mizuiro_migi{
+		width: 354px;
+		height: 266px;
+		padding-left: 19px;
+		padding-right: 21px;
+	}
+	.mizuiroright_h{
+		padding-top: 12px;
+	}
+	.br-spBlock{
+		display: block;
+	}
+}
+
+
+
+
+.featured {
+	font-weight: 400;
+	font-size: 22px;
+	color: rgba(33, 36, 61, 1);
+	margin-top: 15px;
+	height: 60px;
+}
+.designingsyashin {
+	width: 246px;
+	height: 180px;
+    margin-top: 11px;
+}
+.designing{
+    display: flex;
+    gap: 18px;
+}
+.designing_migi{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.designing_h{
+    display: block;
+    height: 44px;
+    font-weight: 700;
+    font-size: 30px;
+}
+.designing_flex{
+    display: flex;
+    column-gap: 26px;
+}
+.y2020{
+    display: block;
+    background-color: rgba(20, 40, 80, 1);
+    width: 62px;
+    height: 25px;
+    border-radius: 16px;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 900;
+    font-size: 18px;
+    text-align: center;
+}
+.designing_usumoji{
+    color: rgba(134, 149, 164, 1);
+    font-weight: 400;
+    font-size: 20px;
+}
+.designing_setsumei{
+    font-weight: 400;
+    font-size: 16px;
+}
+.separateLine{
+    background-color: rgba(224, 224, 224, 1);
+    width: 100%;
+    height: 1px;
+    margin-top: 35px;
+}
+
+.vibrantPicture {
+	width: 246px;
+	height: 180px;
+    margin-top: 11px;
+}
+.vibrant{
+    display: flex;
+    gap: 18px;
+    margin-top: 29px;
+}
+.vibrantRight{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.vibrant_h{
+    display: block;
+    height: 44px;
+    font-weight: 700;
+    font-size: 30px;
+}
+.vibrant_flex{
+    display: flex;
+    column-gap: 26px;
+}
+.y2018{
+    display: block;
+    background-color: rgba(20, 40, 80, 1);
+    width: 62px;
+    height: 25px;
+    border-radius: 16px;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 900;
+    font-size: 18px;
+    text-align: center;
+}
+.vibrant_gray{
+    color: rgba(134, 149, 164, 1);
+    font-weight: 400;
+    font-size: 20px;
+}
+.vibrantExplain{
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.Days36Picture {
+	width: 246px;
+	height: 180px;
+    margin-top: 11px;
+}
+.Days36{
+    display: flex;
+	gap: 18px;
+    margin-top: 29px;
+}
+.Days36Right{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.Days36_h{
+    display: block;
+    height: 44px;
+    font-weight: 700;
+    font-size: 30px;
+}
+.Days36_flex{
+    display: flex;
+    column-gap: 26px;
+}
+.Days36_gray{
+    color: rgba(134, 149, 164, 1);
+    font-weight: 400;
+    font-size: 20px;
+}
+.Days36Explain{
+    font-weight: 400;
+    font-size: 16px;
+}
+
+@media (max-width: 890px){
+	.featured{
+		text-align: center;
+	}
+	.designing{
+		flex-direction: column;
+		align-items: center;
+	}
+	.designingsyashin{
+		width: 98%;
+		height: auto;
+		margin-top: 0;
+	}
+	.designing_h{
+		font-size: 24px;
+	}
+	.vibrant{
+		display: none;
+	}
+	.Days36{
+		display: none;
+	}
+}
